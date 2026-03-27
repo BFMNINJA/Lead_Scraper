@@ -1,0 +1,6 @@
+google-search-results
+requests
+beautifulsoup4
+pandas
+tqdm
+python-dotenv
